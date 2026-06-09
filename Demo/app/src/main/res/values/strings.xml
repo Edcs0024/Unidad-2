@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Demo</string>
+    <string name="titulo">Eduardo</string>
+    <string name="texto">
+Welcome to the demo application\n
+This screen shows how Android can display long text inside a TextView\n
+The purpose of this message is only educational\n
+You can scroll and read the content to verify that the interface works correctly\n
+Android applications often store visible text inside the resources folder\n
+This allows translations and easier maintenance\n
+Developers should avoid placing hardcoded text directly inside the layout files\n
+Instead they should reference string resources\n
+This improves organization and compatibility\n
+Long messages can be used for instructions, credits or descriptions\n
+For example an about section inside an app\n
+Or instructions explaining how the program works\n
+Sometimes a program needs to explain to the user what buttons do\n
+Sometimes it explains how to register or log in\n
+In other cases it can show rules of a game or steps of a tutorial\n
+This example simply fills space to test scrolling behavior\n
+If your text is very large Android can still render it\n
+You only need to use a ScrollView in the layout\n
+Then the TextView can expand vertically\n
+The user will be able to read everything comfortably\n
+Resource files are very important in Android development\n
+They also help when supporting multiple languages\n
+For example Spanish English or French versions of the same app\n
+Each language uses a different values folder\n
+The program automatically selects the correct one\n
+This makes professional applications possible\n
+Keep practicing and testing your interface\n
+Learning Android requires patience and experimentation\n
+Small errors are normal during development\n
+Reading error messages carefully helps a lot\n
+With time you will recognize them quickly\n
+Congratulations you successfully displayed a long string resource\n
+End of message
+</string>
+</resources>
